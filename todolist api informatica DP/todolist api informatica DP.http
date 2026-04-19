@@ -1,0 +1,6 @@
+@todolist_api_informatica_DP_HostAddress = http://localhost:5195
+
+GET {{todolist_api_informatica_DP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

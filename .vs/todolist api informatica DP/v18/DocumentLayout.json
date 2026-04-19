@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\visual studios programas\\todolist api informatica DP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|d:\\visual studios programas\\todolist api informatica dp\\todolist api informatica dp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|solutionrelative:todolist api informatica dp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|d:\\visual studios programas\\todolist api informatica dp\\todolist api informatica dp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|solutionrelative:todolist api informatica dp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|d:\\visual studios programas\\todolist api informatica dp\\todolist api informatica dp\\controllers\\personascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|solutionrelative:todolist api informatica dp\\controllers\\personascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|d:\\visual studios programas\\todolist api informatica dp\\todolist api informatica dp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|solutionrelative:todolist api informatica dp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|d:\\visual studios programas\\todolist api informatica dp\\todolist api informatica dp\\controllers\\todoitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|solutionrelative:todolist api informatica dp\\controllers\\todoitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|d:\\visual studios programas\\todolist api informatica dp\\todolist api informatica dp\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|solutionrelative:todolist api informatica dp\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|d:\\visual studios programas\\todolist api informatica dp\\todolist api informatica dp\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|solutionrelative:todolist api informatica dp\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|d:\\visual studios programas\\todolist api informatica dp\\todolist api informatica dp\\models\\personas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|solutionrelative:todolist api informatica dp\\models\\personas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|d:\\visual studios programas\\todolist api informatica dp\\todolist api informatica dp\\services\\ipersonaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|solutionrelative:todolist api informatica dp\\services\\ipersonaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|d:\\visual studios programas\\todolist api informatica dp\\todolist api informatica dp\\models\\todoitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|solutionrelative:todolist api informatica dp\\models\\todoitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|d:\\visual studios programas\\todolist api informatica dp\\todolist api informatica dp\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|solutionrelative:todolist api informatica dp\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|d:\\visual studios programas\\todolist api informatica dp\\todolist api informatica dp\\dbos\\personadbos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|solutionrelative:todolist api informatica dp\\dbos\\personadbos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|d:\\visual studios programas\\todolist api informatica dp\\todolist api informatica dp\\services\\personaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B8C9241-1AFB-464F-81B3-B05C3FD2AC3B}|todolist api informatica DP\\todolist api informatica DP.csproj|solutionrelative:todolist api informatica dp\\services\\personaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PersonaServices.cs",
+              "DocumentMoniker": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Services\\PersonaServices.cs",
+              "RelativeDocumentMoniker": "todolist api informatica DP\\Services\\PersonaServices.cs",
+              "ToolTip": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Services\\PersonaServices.cs",
+              "RelativeToolTip": "todolist api informatica DP\\Services\\PersonaServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T13:39:44.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IPersonaServices.cs",
+              "DocumentMoniker": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Services\\IPersonaServices.cs",
+              "RelativeDocumentMoniker": "todolist api informatica DP\\Services\\IPersonaServices.cs",
+              "ToolTip": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Services\\IPersonaServices.cs",
+              "RelativeToolTip": "todolist api informatica DP\\Services\\IPersonaServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T13:39:44.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "todolist api informatica DP\\wwwroot\\index.html",
+              "ToolTip": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\wwwroot\\index.html",
+              "RelativeToolTip": "todolist api informatica DP\\wwwroot\\index.html",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-19T13:39:44.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PersonasController.cs",
+              "DocumentMoniker": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Controllers\\PersonasController.cs",
+              "RelativeDocumentMoniker": "todolist api informatica DP\\Controllers\\PersonasController.cs",
+              "ToolTip": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Controllers\\PersonasController.cs",
+              "RelativeToolTip": "todolist api informatica DP\\Controllers\\PersonasController.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAAANsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T13:39:44.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Personas.cs",
+              "DocumentMoniker": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Models\\Personas.cs",
+              "RelativeDocumentMoniker": "todolist api informatica DP\\Models\\Personas.cs",
+              "ToolTip": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Models\\Personas.cs",
+              "RelativeToolTip": "todolist api informatica DP\\Models\\Personas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T13:39:44.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "todolist api informatica DP\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Properties\\launchSettings.json",
+              "RelativeToolTip": "todolist api informatica DP\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-19T13:39:44.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Program.cs",
+              "RelativeDocumentMoniker": "todolist api informatica DP\\Program.cs",
+              "ToolTip": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Program.cs",
+              "RelativeToolTip": "todolist api informatica DP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T13:39:44.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "site.js",
+              "DocumentMoniker": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "todolist api informatica DP\\wwwroot\\js\\site.js",
+              "ToolTip": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "todolist api informatica DP\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQBAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-19T13:39:44.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TodoItemsController.cs",
+              "DocumentMoniker": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Controllers\\TodoItemsController.cs",
+              "RelativeDocumentMoniker": "todolist api informatica DP\\Controllers\\TodoItemsController.cs",
+              "ToolTip": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Controllers\\TodoItemsController.cs",
+              "RelativeToolTip": "todolist api informatica DP\\Controllers\\TodoItemsController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAIwFsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T13:39:44.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\appsettings.json",
+              "RelativeDocumentMoniker": "todolist api informatica DP\\appsettings.json",
+              "ToolTip": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\appsettings.json",
+              "RelativeToolTip": "todolist api informatica DP\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-19T13:39:44.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PersonaDbos.cs",
+              "DocumentMoniker": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Dbos\\PersonaDbos.cs",
+              "RelativeDocumentMoniker": "todolist api informatica DP\\Dbos\\PersonaDbos.cs",
+              "ToolTip": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Dbos\\PersonaDbos.cs",
+              "RelativeToolTip": "todolist api informatica DP\\Dbos\\PersonaDbos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T13:39:44.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "todolist api informatica DP\\Context\\AppDbContext.cs",
+              "ToolTip": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "todolist api informatica DP\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T13:39:44.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TodoItems.cs",
+              "DocumentMoniker": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Models\\TodoItems.cs",
+              "RelativeDocumentMoniker": "todolist api informatica DP\\Models\\TodoItems.cs",
+              "ToolTip": "D:\\visual studios programas\\todolist api informatica DP\\todolist api informatica DP\\Models\\TodoItems.cs",
+              "RelativeToolTip": "todolist api informatica DP\\Models\\TodoItems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T13:39:44.803Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

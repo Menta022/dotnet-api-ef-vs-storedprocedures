@@ -1,0 +1,94 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>To-do CRUD</title>
+    <link href="css/site.css" rel="stylesheet" />
+</head>
+<body>
+    <h1>To-do CRUD</h1>
+    <h3>Create</h3>
+
+    <!-- <form action="javascript:void(0);" method="post" onsubmit="addItem()">
+        <input type="text" id="add-name" placeholder="New to-do" />
+        <input type="submit" value="Add">
+    </form> -->
+    <!-- action="javascript:void(0);" hace que cuando le de al boton submit
+        no se recarge la pagina, hay otras formas tambien de hacerlo.-->
+
+
+    <!-- otra forma de evitar recargar la pagina -->
+     <!-- onsubmit activa el metodo addItems() cuando se envia el formulario
+      y este se envia gracias a que el input es de tipo submit -->
+    <form onsubmit="addItem(); return false;">
+        <input type="text" id="add-name" placeholder="New to-do" />
+        <input type="submit" value="Add">
+    </form>
+    <!--return false es otro metodo para que la pagina no se recarge al
+    hacer click en submit.-->
+
+    <br>
+
+    <table>
+        <tr>
+            <th>¿is complete?</th>
+            <th>Name</th>
+            <th>Actions</th>
+        </tr>
+        <tbody id="todos"></tbody>
+    </table>
+
+    <p id="counter"></p>
+
+    <hr>
+
+    <!-- Store procedures-->
+    <h1>Personas CRUD</h1>
+    <h3>Create</h3>
+
+    <form onsubmit="additemp(); return false;">
+        <input type="text" id="add-name-p" placeholder="Nombre" />
+        <input type="text" id="add-lastname-p" placeholder="Apellido" />
+        <input type="number" id="add-age-p" placeholder="Edad" />
+        <input type="text" id="add-dni-p" placeholder="DNI" />
+        <input type="submit" value="Add">
+    </form>
+
+    <br>
+
+    <table>
+        <tr>
+            <th>id</th>
+            <th>Nombre</th>
+            <th>spellido</th>
+            <th>edad</th>
+            <th>DNI</th>
+            <th>Actions</th>
+        </tr>
+        <tbody id="personas"></tbody>
+    </table>
+
+    <p id="counter-p"></p>
+
+
+    <script src="js/site.js" asp-append-version="true"></script>
+    <!-- asp-append-version="true"
+                Su función es agregar automáticamente una versión única (hash) al final de la URL del archivo estático.
+                ej: <script src="js/site.js" asp-append-version="true"></script>
+                se veria asi <script src="js/site.js?v=E5A8F2D6C34A12B3B6"></script>
+            Sirve para controlar el caché del navegador de forma automática.
+
+    Cuando cambiás el archivo js/site.js, el framework detecta que su contenido cambió y genera un nuevo hash distinto.
+    Entonces el navegador ve una nueva URL (por ejemplo, site.js?v=xxxxxxx) y descarga el archivo actualizado,
+    en lugar de usar el que tenía guardado en caché.
+    Sin esto, los usuarios podrían seguir viendo una versión vieja del archivo aunque vos ya lo hayas actualizado.
+        -->
+
+    <!-- con esto cargo el metod que se encuentra en el js
+        y lo ejecuto desde el html -->
+    <script type="text/javascript">
+        getItems();
+        getItemsp();
+    </script>
+</body>
+</html>
